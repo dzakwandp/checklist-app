@@ -1,0 +1,24 @@
+{
+  "name": "checklist-app",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@pinia/nuxt": "^0.11.3",
+    "@vite-pwa/nuxt": "^1.1.1",
+    "dotenv": "^17.2.4",
+    "firebase": "latest",
+    "pinia": "^3.0.4"
+  },
+  "devDependencies": {
+    "@nuxtjs/tailwindcss": "latest",
+    "nuxt": "latest",
+    "vue": "latest",
+    "vue-router": "latest"
+  }
+}
